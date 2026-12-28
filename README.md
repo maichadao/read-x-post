@@ -2,6 +2,30 @@
 
 适用于 Codex 和 Claude Code 的 Agent Skill：通过 [FxTwitter API v2](https://docs.fxembed.com/api/twitter/) 读取公开 X / Twitter 帖子和 X Articles（长文章）的结构化数据。
 
+## AI Agent 一键安装（推荐）
+
+如果你使用的 Agent 支持 Skills、能访问本地文件和网络，直接复制下面的提示词给它即可。无需手动判断安装目录。
+
+```text
+请帮我安装 read-x-post Skill：
+https://github.com/maichadao/read-x-post
+
+请根据你自身的 Agent 类型、当前版本及本机环境，自动确定正确的个人 Skill 安装目录，并从 GitHub 官方仓库下载最新的正式 Release 版本完成安装。
+
+要求：
+1. 检查现有安装，避免重复安装或覆盖已有修改。
+2. 检查 Python 3.9+ 及网络访问条件。
+3. 保留完整的 SKILL.md 和 scripts 目录。
+4. 安装后运行单元测试，确认 Skill 可被识别和调用；如果无法验证，请如实说明。
+5. 告诉我安装位置、安装版本和具体使用方法。
+
+如果你不支持原生 Skill，请说明原因，并提供适合你自身的工具调用方式。
+
+请直接执行安装，不要只给我操作教程。
+```
+
+正式发布版本见 [Releases](https://github.com/maichadao/read-x-post/releases/latest)。如果你的 Agent 无法自动安装，可以使用下方手动安装步骤。
+
 ## Features
 
 - 接受公开的 X / Twitter 帖子链接，读取正文、作者、时间、互动数据及媒体元数据。
@@ -10,9 +34,9 @@
 - 校验帖子 ID，处理不可用内容、请求限流、网络失败及异常响应。
 - 包含 12 项离线单元测试。
 
-## 安装（macOS / Linux）
+## 手动安装（备用，macOS / Linux）
 
-需要 Git、Python 3.9+ 和能访问 FxTwitter 的网络。私有仓库需先登录具有访问权限的 GitHub 账号。
+需要 Git、Python 3.9+ 和能访问 FxTwitter 的网络。这是公开仓库，下载无需登录 GitHub。
 
 将仓库克隆到 Codex 的个人 Skill 目录（首次安装、目标路径不存在时执行）：
 
